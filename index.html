@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>犬貓常見先天性心臟病臨床指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+        body {
+            /* 溫暖淺色背景（米白/淺奶油色） */
+            background-color: #FDFBF7; 
+            font-family: 'Noto Sans TC', sans-serif;
+            /* 深灰文字 */
+            color: #374151; 
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* 柔和金黃色重點框 */
+        .highlight-gold {
+            background-color: #FFFCF3;
+            border-left: 5px solid #FCD34D;
+        }
+        /* 淺藍綠色重點框 */
+        .highlight-teal {
+            background-color: #F0FDFA;
+            border-left: 5px solid #5EEAD4;
+        }
+        /* 溫暖橘色標題 */
+        .text-warm-orange {
+            color: #EA580C; 
+        }
+        .border-warm-orange {
+            border-color: #EA580C;
+        }
+        .bg-warm-orange {
+            background-color: #EA580C;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden border border-gray-100">
+        
+        <!-- Header & General Intro -->
+        <header class="p-8 md:p-12 border-b border-gray-100">
+            <h1 class="text-3xl md:text-4xl font-black text-warm-orange mb-6 flex items-center gap-3 tracking-wide">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-warm-orange"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                犬貓先天性心臟病臨床指南
+            </h1>
+            <p class="text-gray-600 text-lg mb-8 font-medium leading-relaxed">
+                先天性心臟病（Congenital Heart Disease, CHD）是指病患在胚胎發育時期，即存在的心臟結構異常。多數病例會在<strong class="text-gray-800">幼年時期</strong>，因例行檢查聽診到<strong class="text-gray-800">心雜音（Heart murmurs）</strong>或觀察到<strong class="text-gray-800">發紺（Cyanosis）</strong>等臨床症狀而被發現；然而，仍有部分病程進展緩慢的案例，直至<strong class="text-gray-800">成年甚至老年期</strong>才獲得確診。早期篩檢與專業介入，是改善預後的關鍵。
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="highlight-teal p-6 rounded-2xl shadow-sm">
+                    <h3 class="text-xl font-bold text-teal-800 mb-3 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        精準醫學與高階影像診斷
+                    </h3>
+                    <p class="text-sm text-gray-700 font-medium">
+                        基礎的心臟評估高度仰賴聽診與<strong class="text-teal-900">心臟超音波（Echocardiography）</strong>。然而，面對複雜型先天性心臟病（如多重複合畸形或血管環異常），僅依賴超音波常無法窺見全貌。這類病例需搭配<strong class="text-teal-900">心臟血管電腦斷層攝影（CTA）</strong>等高階影像技術，進行精確的 3D 解剖重建，為後續的外科手術提供至關重要的藍圖。
+                    </p>
+                </div>
+                <div class="highlight-gold p-6 rounded-2xl shadow-sm">
+                    <h3 class="text-xl font-bold text-yellow-800 mb-3 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        分流方向改變的潛在風險
+                    </h3>
+                    <p class="text-sm text-gray-700 font-medium">
+                        當心臟壓力改變，發生<strong class="text-yellow-900">右至左分流（Right-to-left shunt）</strong>時（如法洛氏四重畸形或艾森曼格症候群），缺氧血會繞過肺部直接進入體循環。這不僅會導致肉眼可見的黏膜發紺，長期缺氧更會刺激紅血球生成素分泌，引發<strong class="text-yellow-900">多血症（Polycythemia）</strong>，進而帶來血液黏滯度過高、微血管栓塞及多重器官損傷的風險。
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tabs Navigation -->
+        <div class="flex bg-[#FDFBF7]">
+            <button onclick="switchTab('dogs')" id="tab-btn-dogs" class="flex-1 py-5 px-6 text-center font-bold text-lg text-warm-orange bg-white border-b-4 border-warm-orange transition-all duration-200">
+                🐶 犬隻常見先天性心臟病
+            </button>
+            <button onclick="switchTab('cats')" id="tab-btn-cats" class="flex-1 py-5 px-6 text-center font-bold text-lg text-gray-400 border-b-4 border-transparent hover:text-gray-600 transition-all duration-200">
+                🐱 貓隻常見先天性心臟病
+            </button>
+        </div>
+
+        <!-- Tab Content: Dogs -->
+        <div id="tab-content-dogs" class="tab-content active p-6 md:p-12">
+            <h2 class="text-2xl font-black text-warm-orange mb-8 flex items-center gap-2">
+                疾病分類與實證治療方案
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- Disease 1 -->
+                <div class="bg-white border border-gray-100 rounded-2xl p-6 md:p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">動脈導管未閉 (PDA)</h3>
+                    <p class="text-warm-orange font-bold text-sm mb-4">左至右分流型 ｜ 血管層級異常</p>
+                    <p class="text-gray-600 mb-5 font-medium">
+                        主動脈與肺動脈之間的胚胎期血管未能在出生後正常關閉。由於主動脈壓力較高，血液會持續流向肺動脈，造成左心系統承受過度的容量超載，若未處理極易發展為左心衰竭。
+                    </p>
+                    <div class="highlight-teal p-4 rounded-xl">
+                        <strong class="text-teal-900 block mb-2">臨床建議治療：</strong> 
+                        <p class="text-sm text-gray-700 font-medium">目前首選為微創心導管介入治療（使用 ACD 或 Coil 進行封堵）。若病患體型過小或解剖構造不適合放置封堵器，則可選擇傳統開胸進行導管結紮手術，整體治癒率極高。</p>
+                    </div>
+                </div>
+
+                <!-- Disease 2 -->
+                <div class="bg-white border border-gray-100 rounded-2xl p-6 md:p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">主動脈瓣下狹窄 (SAS)</h3>
+                    <p class="text-warm-orange font-bold text-sm mb-4">阻塞型 ｜ 左心室流出通道異常</p>
+                    <p class="text-gray-600 mb-5 font-medium">
+                        主動脈瓣膜下方存在異常的纖維組織環，阻礙血液從左心室打入主動脈。此疾病好發於黃金獵犬、拳師犬等大型犬種。由於左心室需耗費極大力量將血液擠出，會導致心肌嚴重肥厚，重度患者具有心律不整與猝死的風險。
+                    </p>
+                    <div class="highlight-teal p-4 rounded-xl">
+                        <strong class="text-teal-900 block mb-2">臨床建議治療：</strong> 
+                        <p class="text-sm text-gray-700 font-medium">輕度狹窄通常建議使用乙型阻斷劑 (Beta-blockers) 進行內科控制以保護心肌。針對重度狹窄，可由專科醫師評估執行心導管高壓氣球擴張術 (Balloon valvuloplasty) 或最新的切割氣球技術 (Cutting balloon)，但術後狹窄復發率在臨床上仍是一項挑戰。</p>
+                    </div>
+                </div>
+
+                <!-- Disease 3 -->
+                <div class="bg-white border border-gray-100 rounded-2xl p-6 md:p-8 shadow-sm">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">肺動脈瓣狹窄 (PS)</h3>
+                    <p class="text-warm-orange font-bold text-sm mb-4">阻塞型 ｜ 右心室流出通道異常</p>
+                    <p class="text-gray-600 mb-5 font-medium">
+                        肺動脈瓣膜發生融合或發育不良，導致右心室必須承受極大的壓力才能將血液送至肺部進行氣體交換，長期下來會引發右心室向心性肥厚，最終可能導致右心衰竭。
+                    </p>
+                    <div class="highlight-teal p-4 rounded-xl text-sm font-medium">
+                        <strong class="text-teal-900 block mb-2 text-base">臨床建議治療：</strong> 
+                        <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                            <li><strong class="text-teal-900">心導管氣球擴張術 (Balloon valvuloplasty)：</strong> 為目前單純性瓣膜狹窄 (Type A) 的首選標準治療，多數病患在術後生活品質可獲大幅改善，並能享有正常的預期壽命。</li>
+                            <li><strong class="text-teal-900">跨瓣膜肺動脈支架置放術 (Transvalvular pulmonic stent)：</strong> 針對氣球擴張術成效有限的複雜型病例（例如：肺動脈瓣環發育不良、瓣上狹窄，或伴隨冠狀動脈異常/R2A畸形），透過心導管放置血管支架來穩定撐開狹窄處，是近年新興且成效卓越的微創介入選項。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Content: Cats -->
+        <div id="tab-content-cats" class="tab-content p-6 md:p-12">
+            <h2 class="text-2xl font-black text-warm-orange mb-8 flex items-center gap-2">
+                疾病分類與實證治療方案
+            </h2>
+            
+            <p class="text-gray-600 mb-8 font-medium text-lg">
+                貓咪的先天性心臟病發生率較犬隻略低。不同於犬隻常見的動脈導管未閉 (PDA)，貓咪臨床上最常面臨的先天性心臟缺陷為<strong class="text-gray-800">心室中隔缺損 (VSD)</strong> 以及<strong class="text-gray-800">房室瓣發育不良 (AV valve dysplasia)</strong>。
+            </p>
+
+            <!-- Spotlight on VSD -->
+            <div class="highlight-gold rounded-3xl p-8 mb-10 shadow-sm">
+                <h3 class="text-2xl font-black text-gray-800 mb-6 flex items-center gap-2">
+                    心室中隔缺損 (VSD) 深度解析
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-lg text-warm-orange mb-2">解剖位置特性</h4>
+                        <p class="text-gray-700 text-sm mb-6 font-medium leading-relaxed">
+                            VSD 是指分隔左右心室的肌肉或膜狀中隔在發育過程中未能完全閉合。在貓咪的病例中，最常見的破洞位置為位於主動脈瓣正下方的<strong class="text-gray-900">膜周邊缺損 (Perimembranous VSD)</strong>，其次為位於心室肌肉層的肌膜部缺損 (Muscular VSD)。
+                        </p>
+
+                        <h4 class="font-bold text-lg text-warm-orange mb-2">血流動力學之影響</h4>
+                        <p class="text-gray-700 text-sm mb-6 font-medium leading-relaxed">
+                            由於正常生理下，左心室的收縮壓遠高於右心室，因此血液會在心室收縮時，經由缺損處產生<strong class="text-gray-900">左至右分流 (Left-to-right shunt)</strong>。這會導致過多血液異常進入右心室與肺循環，隨後又全數流回左心房與左心室。在這樣的血流交互作用下，雖然缺損發生在心室之間，最終承受<strong class="text-gray-900">容量超載 (Volume overload)</strong> 而發生嚴重擴張與衰竭的，反而是左心系統。
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-lg text-warm-orange mb-2">Qp/Qs 評估與心衰竭風險</h4>
+                        <p class="text-gray-700 text-sm mb-3 font-medium">
+                            臨床上，<strong class="text-gray-900">Qp/Qs 比值</strong> 是心臟專科醫師評估 VSD 嚴重程度與決定治療方針的客觀指標：<br>
+                            <span class="text-gray-500 text-xs tracking-wide">Qp = 肺循環血流量 ｜ Qs = 體循環血流量</span>
+                        </p>
+                        <ul class="list-none space-y-3 mb-6">
+                            <li class="bg-white p-3 rounded-xl border border-yellow-100 shadow-sm">
+                                <strong class="text-yellow-700 block text-sm">數值小於 1.5（小型缺損）：</strong> 
+                                <span class="text-sm text-gray-600 font-medium">屬於限制型缺損，分流量小，病患通常終身無明顯臨床症狀，預後良好。</span>
+                            </li>
+                            <li class="bg-white p-3 rounded-xl border border-yellow-100 shadow-sm">
+                                <strong class="text-yellow-700 block text-sm">數值大於 1.5 至 2.0（中大型缺損）：</strong> 
+                                <span class="text-sm text-gray-600 font-medium">代表存在顯著的分流。這會大幅增加<strong class="text-gray-800">左側鬱血性心衰竭 (Left-sided CHF)</strong> 的風險；若長期未妥善控制，甚至可能導致肺動脈高壓，進而發展為不可逆的艾森曼格症候群 (Eisenmenger syndrome)。</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-2 bg-white p-6 rounded-2xl shadow-sm">
+                    <h4 class="font-bold text-lg text-warm-orange mb-4">醫療處置與外科選項</h4>
+                    <p class="text-sm text-gray-700 mb-4 font-medium">
+                        針對症狀顯著的 VSD 貓咪，內科治療主要著重於心衰竭的藥物控制（如利尿劑與血管擴張劑）。在外科與微創介入方面，專業選項包含：
+                    </p>
+                    <ul class="space-y-4 text-sm font-medium">
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-yellow-100 text-yellow-600 p-1 rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span class="text-gray-700"><strong class="text-gray-900">肺動脈環紮術 (Pulmonary Artery Banding)：</strong> 這是貓咪臨床上最被廣泛應用的外科姑息療法。手術原理是藉由人為適度縮窄肺動脈，提高右心室的壓力，藉此有效減少左至右的分流量，大幅減輕左心的負擔。</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-yellow-100 text-yellow-600 p-1 rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span class="text-gray-700"><strong class="text-gray-900">經皮心導管封堵術 (Percutaneous Device Closure)：</strong> 若經影像學評估，缺損的解剖位置與大小條件允許（通常較適用於肌膜部缺損），可考慮透過微創心導管技術，放置安普拉茲封堵器 (Amplatzer occluder) 來關閉缺損。</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="mt-1 bg-yellow-100 text-yellow-600 p-1 rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span class="text-gray-700"><strong class="text-gray-900">體外循環開心修補手術 (Open Heart Surgery)：</strong> 在心肺機的輔助下，直接進行缺損部位的縫合或使用人工心包膜修補。這是目前唯一能達到「完全根治」的方法；然而，考量貓咪體型嬌小，此項手術的技術門檻極高且設備維護成本龐大，需由經驗豐富的醫療團隊執行。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Other Feline Diseases -->
+            <h3 class="text-xl font-bold text-gray-800 mb-6">其他貓隻常見先天性心臟病</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm">
+                    <h4 class="font-bold text-warm-orange mb-2">法洛氏四重畸形 (Tetralogy of Fallot)</h4>
+                    <p class="text-sm text-gray-600 font-medium leading-relaxed">
+                        這是一種複雜型的先天異常，同時包含：心室中隔缺損、肺動脈狹窄、主動脈右移及右心室肥厚。由於右心阻塞導致缺氧血進入全身，病患早期即容易出現發紺與多血症。治療上可能需要定期的內科放血、給予特定藥物，或進行外科血管分流術 (Blalock-Taussig shunt)。
+                    </p>
+                </div>
+                <div class="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm">
+                    <h4 class="font-bold text-warm-orange mb-2">房室瓣發育不良 (TVD / MVD)</h4>
+                    <p class="text-sm text-gray-600 font-medium leading-relaxed">
+                        屬於三尖瓣或二尖瓣的先天結構異常，會導致病患產生嚴重的瓣膜逆流。這類疾病的預後通常需要謹慎評估，目前臨床多仰賴藥物控制心衰竭症狀，以維持病患的生活品質；外科的瓣膜置換手術在貓科領域仍屬極高難度的發展階段。
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-white text-center p-6 text-sm text-gray-400 border-t border-gray-100 mt-4 font-medium">
+            <p>※ 本衛教內容僅供醫學參考，無法取代專業醫療診斷。每位毛孩的身體狀況不同，具體的治療與高階影像(CTA)評估，請務必與您的專科獸醫師深入討論。</p>
+        </footer>
+    </div>
+
+    <script>
+        function switchTab(tabId) {
+            const tabDogs = document.getElementById('tab-content-dogs');
+            const tabCats = document.getElementById('tab-content-cats');
+            const btnDogs = document.getElementById('tab-btn-dogs');
+            const btnCats = document.getElementById('tab-btn-cats');
+
+            // 隱藏所有內容與重置按鈕樣式
+            tabDogs.classList.remove('active');
+            tabCats.classList.remove('active');
+            
+            btnDogs.className = "flex-1 py-5 px-6 text-center font-bold text-lg text-gray-400 border-b-4 border-transparent hover:text-gray-600 transition-all duration-200";
+            btnCats.className = "flex-1 py-5 px-6 text-center font-bold text-lg text-gray-400 border-b-4 border-transparent hover:text-gray-600 transition-all duration-200";
+
+            // 啟動點擊的標籤
+            if(tabId === 'dogs') {
+                tabDogs.classList.add('active');
+                btnDogs.className = "flex-1 py-5 px-6 text-center font-bold text-lg text-warm-orange bg-white border-b-4 border-warm-orange transition-all duration-200";
+            } else {
+                tabCats.classList.add('active');
+                btnCats.className = "flex-1 py-5 px-6 text-center font-bold text-lg text-warm-orange bg-white border-b-4 border-warm-orange transition-all duration-200";
+            }
+        }
+    </script>
+</body>
+</html>
